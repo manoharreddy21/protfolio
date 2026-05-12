@@ -10,7 +10,7 @@ Static portfolio website built with HTML and CSS.
 
 ## Deploy on GitHub Pages
 
-1. Create a new GitHub repository named `manohar-portfolio`.
+1. Create a new GitHub repository named `protfolio`.
 2. Run these commands inside this folder:
 
 ```bash
@@ -18,7 +18,7 @@ git init
 git add .
 git commit -m "Add portfolio website"
 git branch -M main
-git remote add origin https://github.com/manoharreddy21/manohar-portfolio.git
+git remote add origin https://github.com/manoharreddy21/protfolio.git
 git push -u origin main
 ```
 
@@ -31,4 +31,5 @@ Your site will be available at:
 
 ```text
 https://manoharreddy21.github.io/manohar-portfolio/
+https://manoharreddy21.github.io/protfolio/
 ```
